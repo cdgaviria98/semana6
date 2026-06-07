@@ -1,0 +1,9 @@
+Al enviar la petición POST a la ruta /registro, el servidor procesa 
+los datos estructurados gracias al middleware express.json() y devuelve 
+una respuesta en formato JSON con el estado de éxito y los datos replicados:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

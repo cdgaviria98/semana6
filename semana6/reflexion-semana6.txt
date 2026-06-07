@@ -1,0 +1,10 @@
+El uso de datos estructurados como JSON es clave en las plataformas ciudadanas
+porque transforma los reportes de la gente en información limpia que un sistema
+puede entender de forma automática. Cuando un ciudadano envía una queja de forma
+abierta, los datos suelen ser confusos y difíciles de procesar. En cambio, al
+organizar la información en campos fijos como "tipo" y "descripcion", el código
+puede leer, clasificar y enviar esa alerta de inmediato a la oficina encargada.
+Esto no solo acelera el tiempo de respuesta ante los problemas de la comunidad,
+sino que también evita errores humanos al transcribir los datos, facilita el uso
+de automatizaciones y permite guardar un registro ordenado para crear gráficos o
+estadísticas reales que ayuden a mejorar la gestión en el territorio.
